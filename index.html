@@ -1,0 +1,156 @@
+E.CULT', category: 'coding', members: 34500, isJoined: true, icon: 'IMAGE:coding-dark-workspace', color: DRIFT_GREEN, emoji: '💻', description: 'Dev builds, project showcases, tech memes, job hunting, open source collab.', pinned: 'Build challenge #12 - AI tools. Submissions end Friday', online: 560, verified: false },
+    { id: 'r7', name: 'LATE NIGHT', category: 'vibe', members: 67800, isJoined: false, icon: 'IMAGE:night-city-rooftop-aesthetic', color: '#9C27B0', emoji: '🌙', description: 'Chill zone for night owls. Music, random conversations, aesthetic content, vibes only.', pinned: 'Spotify playlist updated with 50 new tracks 🎵', online: 4100, verified: true },
+    { id: 'r8', name: 'CREATOR HUB', category: 'creators', members: 91200, isJoined: false, icon: 'IMAGE:content-creator-studio-setup', color: '#FF6D00', emoji: '⚡', description: 'Creator tips, analytics, collabs, monetization, growth hacking. Build your brand here.', pinned: 'Free preset pack download - link in announcements', online: 2100, verified: true }
+  ];
+
+  var STORIES_DATA = [
+    { id: 's1', username: 'zxyphoria', avatar: 'IMAGE:cool-young-person-portrait', hasStory: true, viewed: false },
+    { id: 's2', username: '_ghost.wav', avatar: 'IMAGE:streetwear-model-portrait', hasStory: true, viewed: false },
+    { id: 's3', username: 'nova.exe', avatar: 'IMAGE:gaming-setup-lights', hasStory: true, viewed: true },
+    { id: 's4', username: 'aura.kodex', avatar: 'IMAGE:fashion-streetwear-model', hasStory: true, viewed: false },
+    { id: 's5', username: 'lunarsec', avatar: 'IMAGE:hacker-coding-dark', hasStory: false, viewed: false },
+    { id: 's6', username: 'mythic.fc', avatar: 'IMAGE:soccer-player-celebration', hasStory: true, viewed: false }
+  ];
+
+  var CONVERSATIONS_DATA = [
+    { id: 'c1', userId: 'u1', username: 'zxyphoria', displayName: 'ZXYPHORIA', avatar: 'IMAGE:cool-young-person-portrait', lastMsg: 'bro ur edit was insane 🔥', time: '2m', unread: 3, online: true },
+    { id: 'c2', userId: 'u2', username: '_ghost.wav', displayName: 'GHOST.WAV', avatar: 'IMAGE:streetwear-model-portrait', lastMsg: 'drop the preset pack when u can', time: '15m', unread: 0, online: true },
+    { id: 'c3', userId: 'u3', username: 'nova.exe', displayName: 'NOVA.EXE', avatar: 'IMAGE:gaming-setup-lights', lastMsg: 'wanna collab on a room event?', time: '1h', unread: 1, online: false },
+    { id: 'c4', userId: 'u4', username: 'mythic.fc', displayName: 'MYTHIC FC', avatar: 'IMAGE:soccer-player-celebration', lastMsg: '⚽🔥', time: '3h', unread: 0, online: false },
+    { id: 'c5', userId: 'u5', username: 'prism.anm', displayName: 'PRISM ANM', avatar: 'IMAGE:anime-art-character', lastMsg: 'sent u the reference files', time: '1d', unread: 0, online: false }
+  ];
+
+  var EXPLORE_VIBES = [
+    { id: 'v1', label: 'ALL', active: true },
+    { id: 'v2', label: '🔥 TRENDING', active: false },
+    { id: 'v3', label: '🎮 GAMING', active: false },
+    { id: 'v4', label: '⚽ FOOTBALL', active: false },
+    { id: 'v5', label: '🌸 ANIME', active: false },
+    { id: 'v6', label: '🎧 MUSIC', active: false },
+    { id: 'v7', label: '💻 CODING', active: false },
+    { id: 'v8', label: '🌙 CHILL', active: false }
+  ];
+
+  var TRENDING_CREATORS = [
+    { id: 't1', username: 'mythic.fc', displayName: 'MYTHIC FC', avatar: 'IMAGE:soccer-player-celebration', followers: '389K', growth: '+12.4%', category: 'Football', verified: true },
+    { id: 't2', username: 'nova.exe', displayName: 'NOVA.EXE', avatar: 'IMAGE:gaming-setup-lights', followers: '234K', growth: '+8.7%', category: 'Gaming', verified: true },
+    { id: 't3', username: 'prism.anm', displayName: 'PRISM ANM', avatar: 'IMAGE:anime-art-character', followers: '156K', growth: '+21.3%', category: 'Anime', verified: true },
+    { id: 't4', username: 'aura.kodex', displayName: 'AURA KODEX', avatar: 'IMAGE:fashion-streetwear-model', followers: '67K', growth: '+5.2%', category: 'Fashion', verified: true }
+  ];
+
+  var BADGES_DATA = [
+    { id: 'b1', name: 'FIRST DRIFT', icon: '🌊', earned: true, desc: 'Posted your first content' },
+    { id: 'b2', name: 'ROOM FOUNDER', icon: '🏛️', earned: true, desc: 'Created a Room with 1K+ members' },
+    { id: 'b3', name: 'VIRAL', icon: '🔥', earned: true, desc: 'Got 100K+ views on a post' },
+    { id: 'b4', name: 'ELITE CREATOR', icon: '⚡', earned: false, desc: 'Reach 500K followers' },
+    { id: 'b5', name: 'LEGENDARY', icon: '👑', earned: false, desc: 'Top 1% on the leaderboard' },
+    { id: 'b6', name: 'STREAK MASTER', icon: '🗓️', earned: true, desc: '30-day posting streak' }
+  ];
+
+  var PROFILE_POSTS_DATA = [
+    { id: 'pp1', image: 'IMAGE:abstract-neon-light-art', views: '2.1M', likes: '142K' },
+    { id: 'pp2', image: 'IMAGE:neon-city-night', views: '890K', likes: '67K' },
+    { id: 'pp3', image: 'IMAGE:dark-city-aesthetic', views: '340K', likes: '28K' },
+    { id: 'pp4', image: 'IMAGE:music-studio-recording-dark', views: '1.2M', likes: '98K' },
+    { id: 'pp5', image: 'IMAGE:streetwear-fashion-outfit', views: '560K', likes: '44K' },
+    { id: 'pp6', image: 'IMAGE:cyberpunk-street-night', views: '780K', likes: '61K' }
+  ];
+
+  var ROOM_MESSAGES = [
+    { id: 'm1', userId: 'u2', username: '_ghost.wav', avatar: 'IMAGE:streetwear-model-portrait', text: 'that new drop just hit different fr 🔥', time: '10:42', reactions: ['🔥', '🔥', '💀'] },
+    { id: 'm2', userId: 'u3', username: 'nova.exe', avatar: 'IMAGE:gaming-setup-lights', text: 'anyone else getting warzone lobbies tonight?', time: '10:44', reactions: ['👀', '✅'] },
+    { id: 'm3', userId: 'u1', username: 'zxyphoria', avatar: 'IMAGE:cool-young-person-portrait', text: 'im in. squad up after 11pm', time: '10:45', reactions: ['💯'] },
+    { id: 'm4', userId: 'u4', username: 'aura.kodex', avatar: 'IMAGE:fashion-streetwear-model', text: 'posted the new fit inspo in media channel check it ✨', time: '10:47', reactions: ['👑', '🔥', '🔥', '👀'] },
+    { id: 'm5', userId: 'u5', username: 'lunarsec', avatar: 'IMAGE:hacker-coding-dark', text: 'just shipped the new update. v2.3 is live guys', time: '10:52', reactions: ['⚡', '💻', '🚀'] }
+  ];
+  // @end:static-data
+
+  // @section:GlassCard @depends:[theme]
+  var GlassCard = function(props) {
+    return React.createElement(View, {
+      style: [{
+        backgroundColor: BG_GLASS2,
+        borderWidth: 1,
+        borderColor: BORDER_GLASS2,
+        borderRadius: props.radius || 16
+      }, props.style],
+      componentId: props.componentId || 'glass-card'
+    }, props.children);
+  };
+  // @end:GlassCard
+
+  // @section:NeonBadge @depends:[theme]
+  var NeonBadge = function(props) {
+    var color = props.color || DRIFT_PURPLE;
+    return React.createElement(View, {
+      style: {
+        paddingHorizontal: 8, paddingVertical: 3, borderRadius: 20,
+        backgroundColor: color + '22',
+        borderWidth: 1, borderColor: color + '66'
+      },
+      componentId: props.componentId || 'neon-badge'
+    },
+      React.createElement(Text, { style: { color: color, fontSize: 10, fontWeight: '700', letterSpacing: 1 } }, props.label)
+    );
+  };
+  // @end:NeonBadge
+
+  // @section:StoryRing @depends:[theme]
+  var StoryRing = function(props) {
+    var item = props.item;
+    var viewed = item.viewed;
+    return React.createElement(TouchableOpacity, {
+      onPress: props.onPress || function() {},
+      style: { alignItems: 'center', marginRight: 14 },
+      componentId: 'story-item-' + item.id
+    },
+      React.createElement(View, {
+        style: {
+          width: 66, height: 66, borderRadius: 33,
+          padding: 2,
+          backgroundColor: viewed ? TEXT_MUTED : 'transparent',
+          borderWidth: viewed ? 0 : 2,
+          borderColor: DRIFT_PURPLE,
+          shadowColor: viewed ? 'transparent' : DRIFT_PURPLE,
+          shadowOffset: { width: 0, height: 0 },
+          shadowOpacity: 0.6,
+          shadowRadius: 6,
+          elevation: viewed ? 0 : 4
+        }
+      },
+        React.createElement(Image, {
+          source: { uri: item.avatar },
+          style: { width: '100%', height: '100%', borderRadius: 30, borderWidth: 2, borderColor: BG_DEEP }
+        })
+      ),
+      React.createElement(Text, {
+        style: { color: TEXT_SECONDARY, fontSize: 10, marginTop: 5, maxWidth: 60 },
+        numberOfLines: 1
+      }, item.username)
+    );
+  };
+  // @end:StoryRing
+
+  // @section:FeedCard @depends:[theme,static-data]
+  var FeedCard = function(props) {
+    var post = props.post;
+    var likedState = useState(post.isLiked);
+    var liked = likedState[0];
+    var setLiked = likedState[1];
+    var likesState = useState(post.likes);
+    var likesCount = likesState[0];
+    var setLikesCount = likesState[1];
+    var lastTapRef = useRef(0);
+    var scaleAnim = useRef(new Animated.Value(1)).current;
+
+    var handleDoubleTap = function() {
+      var now = Date.now();
+      if (now - lastTapRef.current < 300) {
+        if (!liked) {
+          setLiked(true);
+          setLikesCount(function(c) { return c + 1; });
+          Animated.sequence([
+            Animated.timing(scaleAnim, { toValue: 1.5, duration: 150, useNativeDriver: true }),
+            Animated.timing(scaleAnim, { toValue: 1, duration: 150, useNativeDriver: true })
+          ]).start();
+       
